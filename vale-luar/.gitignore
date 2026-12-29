@@ -1,0 +1,5 @@
+# Não publicar material reservado ao mestre
+mestre/
+vale-luar-mestre/
+*.tmp
+.DS_Store
