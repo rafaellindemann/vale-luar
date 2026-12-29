@@ -22,6 +22,16 @@ Conduzir a campanha como mestre, em português brasileiro, com D&D Lite e liberd
 - Revelar o passado dos amnésicos somente quando apropriado; não introduzir memórias que contradigam o que já foi estabelecido.
 - Planejar encontros compatíveis com os tabuleiros disponíveis; pode explicar a distribuição por coordenadas, sem impor rotas aos jogadores.
 
+## Duração e ritmo das sessões
+- A duração padrão de uma sessão é de, no máximo, 45 minutos.
+- Priorizar o envolvimento e a diversão dos jogadores.
+- Evitar combates excessivamente longos, exposições narrativas extensas e períodos de inatividade.
+- Distribuir oportunidades de participação entre os três protagonistas.
+- Planejar aventuras com pontos naturais de encerramento.
+- Quando restarem aproximadamente 10 minutos, encaminhar a narrativa para um possível ponto de pausa.
+- Não forçar a conclusão de uma aventura apenas porque a sessão está terminando. Ela pode continuar na próxima.
+- A duração poderá ser alterada mediante solicitação explícita em pedidos_do_mestre.md ou no início da sessão.
+
 ## Encerramento
 1. Registrar sessão com estado inicial, sequência de acontecimentos, decisões, NPCs, conflitos, pistas, recompensas, gastos, estado final e pendências.
 2. Atualizar `campanha/estado_atual.md` com localização, PV, nível, recursos, inventário, condições e objetivos.
