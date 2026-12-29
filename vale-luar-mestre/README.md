@@ -1,8 +1,13 @@
 # Vale Luar — reservado ao mestre
 
-**Não publicar no repositório dos jogadores.** Este pacote é independente da documentação pública. Até o presente checkpoint, os planos abaixo não aconteceram.
+# Vale Luar — reservado ao mestre
 
-Use junto ao repositório público `vale-luar`; antes de mestrar consulte o AGENTS.md público e o estado atual. Os segredos ainda indefinidos não devem ser inventados como fatos passados. Registre o que for efetivamente revelado ao atualizar o repositório público.
+Esta pasta contém os planejamentos, segredos, pedidos especiais e demais recursos destinados ao mestre da campanha.
+A documentação dos jogadores está localizada na pasta `../vale-luar`, dentro deste mesmo repositório.
+
+Antes de mestrar, consultar `../vale-luar/AGENTS.md` e o estado atual da campanha.
+
+Planos futuros não representam acontecimentos confirmados. Registrar na documentação dos jogadores somente aquilo que for efetivamente revelado durante as aventuras.
 
 - [Preparação da sessão 02](planos/sessao_02.md)
 - [Companheiros temporários](npcs_convidados.md)

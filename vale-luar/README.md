@@ -18,4 +18,4 @@ O nome do grupo é uma identidade editorial para a campanha; sua adoção dentro
 - [Diário das sessões](sessoes/README.md)
 - [Bestiário](bestiario/README.md) · [Mapas](mapas/README.md)
 
-Este repositório contém apenas material que pode ser compartilhado com os jogadores. Planos futuros e segredos do mestre devem ficar separados. As artes são referências visuais, não registros automáticos de acontecimentos nem medidas oficiais.
+Esta pasta contém o material destinado aos jogadores. Planos futuros e segredos ficam na pasta `vale-luar-mestre`, dentro do mesmo repositório.
