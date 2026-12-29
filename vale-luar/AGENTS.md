@@ -46,7 +46,12 @@ O estado atual é um snapshot de jogo após a última sessão confirmada; os di�
 
 ## Cartografia e exploração
 
-Durante a preparação da sessão, consultar os arquivos `regras-cartografia.md`, `geografia-canonica.md` e `mundo-conhecido.md`.
+Durante a preparação da sessão, consultar:
+
+- ../vale-luar-mestre/regras-cartografia.md
+- ../vale-luar-mestre/geografia-canonica.md
+- mapas/mundo-conhecido.md
+- mapas/mundo-conhecido.png
 
 Incentivar descobertas geográficas por meio de exploração, interações com NPCs, livros, mapas, loots e recompensas.
 

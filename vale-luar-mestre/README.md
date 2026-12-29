@@ -7,3 +7,10 @@ Use junto ao repositório público `vale-luar`; antes de mestrar consulte o AGEN
 - [Preparação da sessão 02](planos/sessao_02.md)
 - [Companheiros temporários](npcs_convidados.md)
 - [Controle de segredos e continuidade](segredos_a_definir.md)
+
+## Consultas do mestre
+
+- [Pedidos especiais](pedidos_do_mestre.md)
+- [Regras de cartografia](regras-cartografia.md)
+- [Geografia canônica](geografia-canonica.md)
+- [Regras de progressão](regras-progressao.md)

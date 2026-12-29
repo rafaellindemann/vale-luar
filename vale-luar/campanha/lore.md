@@ -18,4 +18,10 @@ Targa, Scarlet e Yongbok foram prisioneiros no castelo de um mago que apagou gra
 ## Formação da equipe
 A primeira comunidade que os recebeu como heróis foi Vale Luar. Esse acolhimento está estabelecido e pode fundamentar a ligação do grupo com o lugar. Outros laços, residência e a adoção do nome da equipe dentro do mundo devem ocorrer através do jogo.
 
-Nenhum mapa geográfico oficial, calendário ou história cosmológica foi definido ainda. Expandir conforme as aventuras.
+
+A cartografia oficial é mantida em
+[Mapas](../mapas/README.md) e expandida conforme
+as descobertas dos aventureiros.
+
+O calendário e a história cosmológica ainda não
+foram definidos.

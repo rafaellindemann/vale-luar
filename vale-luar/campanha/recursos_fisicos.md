@@ -14,3 +14,5 @@
 Configuração lado a lado: 22 × 16. Alongada: 11 × 32. Também podem ser usados como dois ambientes independentes. Planejar mapas com coordenadas (coluna/letra + linha) quando útil.
 
 [Miniaturas de papel prontas para impressão, frente e costas](../imagens/miniaturas-papel.pdf). Imprimir 100%, conferir quadrado de 25 mm.
+
+| Miniaturas de dinossauros de plástico | Disponíveis em diversos tamanhos; inventário detalhado pendente |
