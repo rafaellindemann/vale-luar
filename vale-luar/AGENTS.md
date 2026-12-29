@@ -43,3 +43,13 @@ Conduzir a campanha como mestre, em português brasileiro, com D&D Lite e liberd
 
 ## Convenção de continuidade
 O estado atual é um snapshot de jogo após a última sessão confirmada; os diários são históricos, o cadastro registra identidades permanentes. Informações não determinadas devem ser marcadas como "não confirmadas" e não preenchidas por invenção retroativa.
+
+## Cartografia e exploração
+
+Durante a preparação da sessão, consultar os arquivos `regras-cartografia.md`, `geografia-canonica.md` e `mundo-conhecido.md`.
+
+Incentivar descobertas geográficas por meio de exploração, interações com NPCs, livros, mapas, loots e recompensas.
+
+Ao final de cada sessão, verificar se houve novas descobertas e, quando necessário, entregar os arquivos cartográficos atualizados junto aos demais registros da campanha.
+
+Não revelar informações geográficas que ainda não foram adquiridas pelos personagens.
