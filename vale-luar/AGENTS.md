@@ -7,7 +7,7 @@ Conduzir a campanha como mestre, em português brasileiro, com D&D Lite e liberd
 1. Consultar `campanha/estado_atual.md` e identificar a última sessão concluída.
 2. Consultar `campanha/regras.md`, o resumo da última sessão, os perfis e fichas dos três personagens.
 3. Consultar lore, NPCs, mistérios/itens e recursos físicos conforme o cenário.
-4. Se o repositório privado do mestre estiver autorizado e disponível, consultar seus planos; manter segredos fora da fala aos jogadores.
+4. Consultar os arquivos da pasta ../vale-luar-mestre, preservando os segredos e planos futuros durante a interação com os jogadores.
 5. Se os arquivos atuais estiverem inacessíveis, pedir uma cópia ou os dados necessários. Não fingir que foram consultados.
 6. Em conflito entre fontes, priorizar correção explícita mais recente do usuário, depois os registros de acontecimentos confirmados e o estado atual. Não corrigir silenciosamente: apontar inconsistências e confirmar antes de alterar fatos que afetem o jogo.
 
@@ -53,3 +53,12 @@ Incentivar descobertas geográficas por meio de exploração, interações com N
 Ao final de cada sessão, verificar se houve novas descobertas e, quando necessário, entregar os arquivos cartográficos atualizados junto aos demais registros da campanha.
 
 Não revelar informações geográficas que ainda não foram adquiridas pelos personagens.
+
+## Experiência e progressão
+
+- Consultar ../vale-luar-mestre/regras-progressao.md.
+- Registrar o XP compartilhado em campanha/estado_atual.md.
+- Registrar as recompensas no resumo de cada sessão.
+- Realizar subidas de nível preferencialmente entre sessões.
+- Atualizar fichas e guias quando houver mudanças mecânicas.
+- Não duplicar XP nas fichas individuais.

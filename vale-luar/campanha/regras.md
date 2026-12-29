@@ -29,6 +29,12 @@ Sistema adaptado para iniciantes. Esta página consolida as regras presentes nas
 ## Convenções propostas, confirmar antes de tratar como regras definitivas
 - Cone: marcador de seis quadrados em fileiras 1+2+3; escolher orientação e deslocamento lateral com o mestre. Incluir aliados dentro da área.
 - Altitude: marcador por níveis de 1,5 m; subidas, descidas e avanços usam o mesmo orçamento total de movimento. Verificar altura e alcance.
-- Ataques de oportunidade, progressão de nível/XP, queda, regras de arredondamento de dano e demais mecânicas não consolidadas: combinar e registrar à medida que entram em jogo.
+- Ataques de oportunidade, queda, regras de arredondamento de dano e demais mecânicas não consolidadas: combinar e registrar à medida que entram em jogo.
 
 Consulte as fichas individuais para números específicos e exemplos.
+
+## Experiência e progressão
+
+A campanha utiliza XP compartilhado entre os personagens.
+
+Consultar [Regras de progressão](../../vale-luar-mestre/regras-progressao.md).

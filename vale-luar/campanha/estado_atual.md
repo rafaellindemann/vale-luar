@@ -31,3 +31,16 @@ Espólio coletivo separado: **18 PO não distribuídas**, chave de bronze e bilh
 - Confirmar o destino e as condições da carta do prefeito, que foi apenas mencionada no bilhete.
 
 Fonte inicial: resumo da sessão 01 confirmado pelo usuário e fichas de abertura da sessão 02. Não há registro de gastos posteriores.
+
+## Progressão do grupo
+
+- Nível atual: 1
+- XP acumulado: 200
+- Limiar do próximo nível: 300 XP
+- XP restante: 100
+
+### Fragmentos de memória recuperados
+
+- Targa Ryan: 0
+- Scarlet: 0
+- Yongbok: 0

@@ -23,3 +23,14 @@ Ver [estado atual](../campanha/estado_atual.md).
 
 ## Pendências
 Identidade de M., Lua Negra, velha torre, carta do prefeito, fragmento, chave e passado esquecido. Número de goblins e resultados de dados específicos não confirmados; não inventar.
+
+## Experiência concedida
+
+- Derrotar os goblins: 50 XP
+- Recuperar a mochila de Pip: 50 XP
+- Investigar o fragmento: 25 XP
+- Criatividade e interpretação: 25 XP
+- Completar a missão de Pip: 50 XP
+
+Total compartilhado: 200 XP.
+XP acumulado do grupo: 200/300.

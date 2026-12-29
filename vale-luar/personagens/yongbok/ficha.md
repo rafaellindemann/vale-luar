@@ -57,9 +57,3 @@ Furtividade +6 • Prestidigitação +6 • Percepção +4 • Acrobacia +4 • 
 
 Poção de cura: 2d4+2 PV.
 
-## Progressão
-
-- Nível: 1
-- XP acumulado: 200
-- XP para o próximo nível: 300
-- Fragmentos de memória recuperados: 0
