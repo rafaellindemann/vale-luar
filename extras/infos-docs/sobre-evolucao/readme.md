@@ -1,3 +1,8 @@
+---
+Registro de uma conversa, representa a proposta original e que as regras vigentes estão em regras-progressao.md. Isso evita interpretar propostas antigas como regras oficiais.
+---
+
+
 Já tenho algumas ideias! Para Vale Luar, estou pensando em um sistema de progressão híbrido, inspirado no D&D 5e, mas adaptado à nossa mesa familiar e às sessões de 45 minutos.
 
 Quero que vocês tenham a satisfação de acumular XP, evoluir os personagens, desbloquear habilidades e encontrar equipamentos melhores, sem transformar a aventura em uma contabilidade de pontos.
