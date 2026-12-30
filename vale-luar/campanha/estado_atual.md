@@ -12,7 +12,7 @@ Fonte primária dos valores voláteis. Atualização após sessão 02 (29/12/202
 |---|---:|---:|---|---|
 | Targa | 27/27 | 14 | Fúria 2/2; sopro disponível; duas machadinhas (a arremessada foi recuperada) | Nenhuma |
 | Scarlet | 16/16 | 13 | Mana 3/4; pontos de feitiçaria 2/2 recém-desbloqueados; Ilusão Menor não gasta mana; escolha de nova magia pendente | Nenhuma |
-| Yongbok | 19/19 | 13 | Agilidade felina usada na saída da torre; recarrega após um turno sem movimento; 17 flechas; Inspiração Bárdica consumida | Nenhuma |
+| Yongbok | 19/19 | 13 | Agilidade felina usada na saída da torre; recarrega após um turno sem movimento; Inspiração Bárdica consumida | Nenhuma |
 | Paulo Ricardo | 10/10 | 13 | Mana 2/2; Inspiração 2/3; Ilusão Menor não gasta mana | Nenhuma |
 
 Nível 2 dos protagonistas: aumento fixo de PV máximos (+10 Targa, +6 Scarlet, +7 Yongbok); PV atuais aumentam pelo mesmo valor, preservando eventual déficit de vida. Como estavam ilesos, ficam com o máximo. Não há descanso, cura adicional ou reposição automática de recursos. Mana de Scarlet conservada em 3, novo máximo 4; a reserva nova de feitiçaria inicia em 2/2. Paulo permanece no nível 1.
@@ -22,7 +22,7 @@ Nível 2 dos protagonistas: aumento fixo de PV máximos (+10 Targa, +6 Scarlet, 
 |---|---:|---:|---|
 | Targa | 10 PO | 1 | Machado grande, 2 machadinhas, mochila, corda de 15 m, cantil, 3 rações |
 | Scarlet | 10 PO | 1 | Cajado, cristal mágico, adaga, mochila, cantil, 3 rações. Fragmento original fora de sua guarda imediata (esconderijo abaixo). |
-| Yongbok | 10 PO | 1 | 2 adagas, arco curto, 17 flechas, armadura de couro, ferramentas de ladrão, mochila, cantil, 3 rações. Segundo fragmento e documento sob sua guarda, pertencentes ao grupo. |
+| Yongbok | 10 PO | 1 | 2 adagas, arco curto, armadura de couro, ferramentas de ladrão, mochila, cantil, 3 rações. Segundo fragmento e documento sob sua guarda, pertencentes ao grupo. |
 
 Rações não foram descontadas: houve café da manhã na estalagem, sem gasto de ração registrado. Pão velho encontrado por Targa, mas decisão de guardá-lo não confirmada.
 

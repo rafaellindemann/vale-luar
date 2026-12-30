@@ -1,6 +1,7 @@
 # Targa Ryan
 Draconato • Bárbaro • Fogo | Nível 2 | Proficiência +2
 
+
 *D&D Lite — valores mecânicos de referência.*
 
 ## Atributos
@@ -44,3 +45,6 @@ Atletismo +5 • Sobrevivência +3
 ## Inventário e recursos atuais
 Consulte o [estado atual da campanha](../../campanha/estado_atual.md).
 Poção de cura: 2d4+2 PV. XP compartilhado e fragmentos de memória são registrados somente no checkpoint.
+
+## Ícone para o mapa de batalha
+🐲

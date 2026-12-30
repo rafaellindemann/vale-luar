@@ -49,3 +49,6 @@ Furtividade +6 • Prestidigitação +6 • Percepção +4 • Acrobacia +4 • 
 ## Inventário e recursos atuais
 Consulte o [estado atual da campanha](../../campanha/estado_atual.md).
 Poção de cura: 2d4+2 PV. XP compartilhado e fragmentos de memória são registrados somente no checkpoint.
+
+## Ícone para o mapa de batalha
+😼

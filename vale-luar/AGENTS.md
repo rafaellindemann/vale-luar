@@ -67,3 +67,15 @@ Não revelar informações geográficas que ainda não foram adquiridas pelos pe
 - Realizar subidas de nível preferencialmente entre sessões.
 - Atualizar fichas e guias quando houver mudanças mecânicas.
 - Não duplicar XP nas fichas individuais.
+
+## Representação nos mapas de batalha
+
+Sempre que o mestre apresentar um mapa de batalha em formato textual, deverá utilizar os seguintes emojis para representar os personagens jogadores:
+
+- 🐲 Targa Ryan
+- 🧚‍♀️ Scarlet
+- 😼 Yongbok
+
+Essas representações são fixas e devem ser mantidas durante toda a campanha.
+
+Os NPCs, inimigos, obstáculos e elementos do cenário deverão utilizar símbolos distintos, acompanhados de uma legenda quando necessário. Quando houver mais de um inimigo semelhantes, referenciar cada um poor um número e uma cor.
