@@ -4,15 +4,12 @@ A dinâmica acordada é introduzir, ocasionalmente, um companheiro jogável temp
 
 - Ficha mecânica: [Paulo Ricardo](npcs/paulo-ricardo.md).
 
-
 ## Objetivos dos DMPCs
 
-A participação dos DMPCs possui dois objetivos primários, podendo atender a um ou ambos:
-1. Suprir lacunas mecânicas ou estratégicas da equipe.
-2. Demonstrar, de forma prática e didática, as capacidades de diferentes classes e raças.
+- Suprir lacunas mecânicas ou estratégicas da equipe.
+- Demonstrar, de forma prática e didática, as capacidades de diferentes classes e raças.
 
 ### Diretrizes
-
 - Priorizar o protagonismo dos personagens jogadores.
 - Não tomar decisões importantes pela equipe.
 - Não resolver automaticamente os desafios.
@@ -24,16 +21,17 @@ A participação dos DMPCs possui dois objetivos primários, podendo atender a u
 - Participar temporariamente, salvo decisão posterior.
 - Possibilitar reencontros em aventuras futuras.
 
-
-## NPC planejado — Paulo Ricardo
-- Halfling, bardo, Colégio do Conhecimento (quando a adaptação permitir mecanicamente).
-- Cabelos pretos com mullet; estética de roqueiro medieval. Músico, contador de histórias, viajante experiente, conhecedor de caminhos e lugares.
-- Carismático, bem-humorado, pragmático; motivação: viajar com segurança aproveitando a proteção oferecida pelo trio enquanto presta colaboração.
-- Participação prevista: sessão 02, apenas uma aventura. Ainda não foi apresentado aos jogadores.
-- Ficha, nível, PV, magias e recursos concretos: ainda a definir. Não confundir brincadeiras sobre Carisma +5 com estatísticas oficiais.
+## DMPC ativo — Paulo Ricardo
+- Halfling, bardo, nível 1; Colégio do Conhecimento como possibilidade futura, sem habilidades de subclasse atualmente.
+- Cabelos pretos com mullet; estética de roqueiro medieval. Músico, contador de histórias e viajante experiente.
+- Carismático, bem-humorado, pragmático; acompanha o trio por segurança mútua e oferece suporte.
+- Apresentado na estalagem de Vale Luar na sessão 02; aceitou viajar com os protagonistas e guiou-os até a velha torre.
+- Demonstrou História, Ilusão Menor e Inspiração Bárdica. A cura e demais capacidades ainda podem ser demonstradas organicamente.
+- Última localização: exterior da porta lateral da velha torre. Continua acompanhando o grupo até um ponto seguro/natural de despedida; não forçar saída por ter terminado a sessão.
+- PV, mana e inspirações atuais: [checkpoint](../vale-luar/campanha/estado_atual.md). A subida de nível dos protagonistas não altera automaticamente o nível de Paulo.
+- Referência pública: [NPCs](../vale-luar/campanha/npcs.md).
 
 ## NPC planejado — Petit
 - Anão, feio, fedorento, desgrenhado, pouco preocupado com higiene.
 - Não gosta de Targa por nenhum motivo conhecido. A antipatia gratuita é uma piada interna; não inventar uma explicação dramática.
 - Classe, aparência adicional, motivação de viagem, ficha, nível e sessão de introdução: a definir. Ainda não apresentado aos jogadores.
-

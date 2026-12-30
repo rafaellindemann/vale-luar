@@ -2,21 +2,19 @@
 
 Halfling • Bardo • Nível 1 • Proficiência +2
 
-**Status:** planejado para a sessão 02; ainda não apresentado aos personagens.  
+**Status:** ativo desde a sessão 02; acompanha temporariamente os protagonistas na aventura da velha torre.  
 **Sistema:** D&D Lite de Vale Luar.  
 **Função:** suporte, cura, inspiração e demonstração de habilidades de bardo e halfling. Não é integrante permanente da equipe.
 
 ## Perfil
-
 - Aparência: cabelos pretos com mullet, roupas de viajante e estética de roqueiro medieval.
 - Personalidade: carismático, bem-humorado, pragmático; gosta de histórias e música.
 - Motivação: viajar com maior segurança em companhia do trio, retribuindo com suporte e conhecimento das estradas.
 - Conhecimentos: relatos e caminhos que um viajante poderia conhecer; não possui acesso aos segredos do mestre.
 - Colégio futuro: Colégio do Conhecimento como possibilidade temática; sem habilidades de subclasse no nível 1.
-- Participação: temporária, condicionada ao encontro e à aceitação dos jogadores. Seguirá seu próprio caminho quando houver um ponto narrativo natural.
+- Participação: temporária; seguirá seu próprio caminho quando houver um ponto narrativo natural.
 
 ## Atributos
-
 | Atributo | Valor | Modificador |
 |---|---:|---:|
 | FOR | 8 | -1 |
@@ -27,7 +25,6 @@ Halfling • Bardo • Nível 1 • Proficiência +2
 | CAR | 16 | +3 |
 
 ## Estatísticas
-
 | PV máximos | CA | Iniciativa | Movimento | Percepção passiva |
 |---:|---:|---:|---:|---:|
 | 10 | 13 | +2 | 5 q. | 11 |
@@ -36,12 +33,10 @@ Halfling • Bardo • Nível 1 • Proficiência +2
 - Armadura de couro: CA 11 + DES.
 - Alcance de magia: conforme a habilidade.
 - Ataque mágico: +5; CD de magia: 13.
-- PV iniciais previstos: 10/10.
-- Mana inicial: 2/2; recarga por descanso longo.
-- Inspiração inicial: 3/3; recarga por descanso longo.
+- Mana máxima: 2; recarga por descanso longo.
+- Inspiração máxima: 3; recarga por descanso longo.
 
 ## Ataques e truques
-
 | Ataque | Alcance | Acerto / resistência | Efeito |
 |---|---|---|---|
 | Adaga | 1 q. ou 4 q. arremessada | d20 + 4 contra CA | 1d4+2 perfurante |
@@ -51,9 +46,7 @@ Halfling • Bardo • Nível 1 • Proficiência +2
 Zombaria viciosa não requer que o alvo compreenda as palavras, mas ele deve conseguir ouvir o bardo. Em sucesso na resistência, nenhum efeito. Truques são ilimitados e usam uma ação.
 
 ## Habilidades de bardo
-
 ### Inspiração bárdica
-
 - 3 usos por descanso longo. Uma ativação gratuita por turno, além da ação normal.
 - Escolher um aliado a até 12 quadrados que consiga ouvir o bardo.
 - O aliado recebe 1d6 de inspiração, válido pelos próximos 10 minutos.
@@ -62,23 +55,18 @@ Zombaria viciosa não requer que o alvo compreenda as palavras, mas ele deve con
 - O jogador do personagem inspirado decide quando usar o dado.
 
 ### Magias (cada conjuração custa 1 mana)
-
 Paulo conhece as três opções abaixo, mas possui apenas 2 pontos de mana por descanso longo. Todas usam uma ação.
 
-**Palavra curativa:** um aliado visível a até 12 quadrados recupera 1d4+3 PV, sem exceder seu máximo. Pode recuperar um aliado inconsciente a 0 PV.
-
-**Curar ferimentos:** tocar um aliado adjacente (1 q.); recupera 1d8+3 PV, sem exceder seu máximo. Pode recuperar um aliado inconsciente a 0 PV.
-
-**Fogo feérico:** escolher uma área de 2 × 2 quadrados a até 12 q. Criaturas na área fazem teste de DES CD 13, incluindo aliados. Quem falhar fica delineado por luz durante até 3 rodadas; ataques contra o alvo têm vantagem enquanto ele estiver visível. Não causa dano. Requer concentração: apenas um efeito sustentado de cada vez, termina se o bardo ficar inconsciente ou decidir encerrá-lo, e se sofrer dano o bardo testa CON CD 10; em falha, o efeito termina.
+- **Palavra curativa:** um aliado visível a até 12 quadrados recupera 1d4+3 PV, sem exceder seu máximo. Pode recuperar um aliado inconsciente a 0 PV.
+- **Curar ferimentos:** tocar um aliado adjacente (1 q.); recupera 1d8+3 PV, sem exceder seu máximo. Pode recuperar um aliado inconsciente a 0 PV.
+- **Fogo feérico:** escolher uma área de 2 × 2 quadrados a até 12 q. Criaturas na área fazem teste de DES CD 13, incluindo aliados. Quem falhar fica delineado por luz durante até 3 rodadas; ataques contra o alvo têm vantagem enquanto ele estiver visível. Não causa dano. Requer concentração: apenas um efeito sustentado de cada vez, termina se o bardo ficar inconsciente ou decidir encerrá-lo, e se sofrer dano o bardo testa CON CD 10; em falha, o efeito termina.
 
 ## Traços de halfling
-
 - **Sorte:** se tirar 1 natural em um teste de atributo, ataque ou resistência com d20, pode rerrolar esse dado uma vez e deve usar o novo resultado.
 - **Bravura:** vantagem em resistências contra medo.
 - **Agilidade halfling:** pode atravessar o espaço de uma criatura maior que ele, respeitando os demais obstáculos e sem encerrar o movimento no mesmo espaço.
 
 ## Perícias
-
 - Persuasão +5
 - Performance +5
 - História +3
@@ -86,8 +74,7 @@ Paulo conhece as três opções abaixo, mas possui apenas 2 pontos de mana por d
 
 Proficiência com instrumentos musicais, incluindo seu alaúde.
 
-## Equipamentos (previstos)
-
+## Equipamentos
 - Alaúde, usado para interpretação e magia.
 - Adaga.
 - Armadura de couro.
@@ -95,7 +82,6 @@ Proficiência com instrumentos musicais, incluindo seu alaúde.
 - Pertences pessoais, separados do inventário e do espólio do grupo.
 
 ## Condução na mesa
-
 - Os jogadores rolam os dados físicos de Paulo Ricardo; o mestre interpreta suas escolhas coerentes com seu papel.
 - Priorizar inspiração, cura de aliados em risco e suporte tático. Não resolver enigmas, liderar negociações, eliminar ameaças sozinho nem revelar informações de mestre.
 - Demonstrar gradualmente inspiração, cura, magia de suporte e, se surgir naturalmente, um traço de halfling.
@@ -103,13 +89,8 @@ Proficiência com instrumentos musicais, incluindo seu alaúde.
 - Em condições normais, deixar o protagonismo e as decisões importantes com Targa, Scarlet e Yongbok.
 - Controlar PV, mana, inspirações, condições, iniciativa e posição normalmente; sem recursos infinitos.
 - Não dividir ou reduzir o XP dos protagonistas por sua presença.
-- Não pressupor que os jogadores aceitem sua companhia nem forçar sua saída em meio a um perigo.
+- Não pressupor que os jogadores aceitem sua companhia em outras viagens nem forçar sua saída em meio a um perigo.
 - Ao término da participação, registrar acontecimentos, recursos relevantes e vínculo com o grupo; não incluir o bardo como integrante permanente.
 
-## Registro de recursos durante a participação
-
-| PV | Mana | Inspiração | Condições |
-|---|---|---|---|
-| 10/10 | 2/2 | 3/3 | Nenhuma prevista |
-
-Os valores acima são iniciais planejados, não acontecimentos já ocorridos. Após a introdução, o estado efetivo deve ser registrado no checkpoint da campanha enquanto o NPC estiver acompanhando o grupo.
+## Registro da participação
+Apresentado na sessão 02. Demonstrou História, Ilusão Menor e Inspiração Bárdica. Acompanha os protagonistas no exterior da velha torre. O [estado atual](../../vale-luar/campanha/estado_atual.md) controla seus PV, mana, inspirações e condições durante a participação. Não atualizar automaticamente o nível do bardo quando os protagonistas sobem de nível.
